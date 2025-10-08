@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Житлово-будівельний кооператив «СУВОРІВСЬКИЙ-8» - Офіційний Сайт</title>
+    <!-- Підключення Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f6;
+        }
+        .tab-content {
+            display: none;
+        }
+        .active-tab {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+        .tab-button.active {
+            background-color: #1e40af; /* Blue-700 */
+            color: white;
+            border-bottom-width: 4px;
+            border-color: #3b82f6; /* Blue-500 */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Заголовок та Навігація -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 20h6M9 10h6"></path></svg>
+                <h1 class="text-2xl font-bold text-gray-800">ЖБК «СУВОРІВСЬКИЙ-8»</h1>
+            </div>
+            <!-- Меню вкладок для десктопа -->
+            <nav class="hidden md:flex space-x-2 p-1 rounded-lg bg-gray-100 mt-4 md:mt-0">
+                <button class="tab-button px-4 py-2 text-sm font-medium text-gray-700 rounded-lg transition duration-150 ease-in-out hover:bg-blue-600 hover:text-white" data-tab="home">Головна</button>
+                <button class="tab-button px-4 py-2 text-sm font-medium text-gray-700 rounded-lg transition duration-150 ease-in-out hover:bg-blue-600 hover:text-white" data-tab="news">Оголошення</button>
+                <button class="tab-button px-4 py-2 text-sm font-medium text-gray-700 rounded-lg transition duration-150 ease-in-out hover:bg-blue-600 hover:text-white" data-tab="docs">Документи</button>
+                <button class="tab-button px-4 py-2 text-sm font-medium text-gray-700 rounded-lg transition duration-150 ease-in-out hover:bg-blue-600 hover:text-white" data-tab="gallery">Фотогалерея</button>
+                <button class="tab-button px-4 py-2 text-sm font-medium text-gray-700 rounded-lg transition duration-150 ease-in-out hover:bg-blue-600 hover:text-white" data-tab="management">Правління & Контакти</button>
+            </nav>
+            <a href="#" class="mt-4 md:mt-0 px-4 py-2 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 transition duration-150 ease-in-out">Особистий Кабінет (Демо)</a>
+        </div>
+        
+        <!-- Меню вкладок для мобільних пристроїв -->
+        <nav class="md:hidden flex justify-around p-2 border-t border-gray-200 bg-gray-50">
+            <button class="tab-button w-1/4 p-2 text-center text-xs font-medium text-gray-600 transition duration-150 hover:text-blue-600" data-tab="home">Головна</button>
+            <button class="tab-button w-1/4 p-2 text-center text-xs font-medium text-gray-600 transition duration-150 hover:text-blue-600" data-tab="news">Оголошення</button>
+            <button class="tab-button w-1/4 p-2 text-center text-xs font-medium text-gray-600 transition duration-150 hover:text-blue-600" data-tab="docs">Документи</button>
+            <button class="tab-button w-1/4 p-2 text-center text-xs font-medium text-gray-600 transition duration-150 hover:text-blue-600" data-tab="gallery">Фото</button>
+            <button class="tab-button w-1/4 p-2 text-center text-xs font-medium text-gray-600 transition duration-150 hover:text-blue-600" data-tab="management">Контакти</button>
+        </nav>
+    </header>
+
+    <!-- Основний контент -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- Секція 1: Головна -->
+        <section id="home" class="tab-content active-tab bg-white p-6 md:p-10 rounded-xl shadow-lg">
+            
+            <!-- БАННЕР З ФОТО БУДИНКУ ТА ТЕКСТОМ НАКЛАДАННЯ -->
+            <div class="mb-8 rounded-xl overflow-hidden shadow-xl relative group">
+                <!-- Зображення банера. ВИКОРИСТОВУЄМО ОРИГІНАЛЬНЕ ІМ'Я З РЕЗЕРВОМ -->
+                <img src="Screenshot_1.jpg" 
+                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1594165561025-a43e745dd324?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D';"
+                     alt="Головне фото будинку ЖБК «СУВОРІВСЬКИЙ-8»" 
+                     class="w-full object-cover h-64 md:h-96 brightness-90 transition duration-300 ease-in-out group-hover:brightness-100">
+                
+                <!-- Текстове накладання -->
+                <div class="absolute inset-0 flex items-center justify-center p-4 bg-black bg-opacity-30">
+                    <div class="text-center">
+                        <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white uppercase tracking-wider leading-tight text-shadow-lg">
+                            ЖБК «СУВОРІВСЬКИЙ-8»
+                        </h2>
+                        <p class="text-xl sm:text-2xl text-yellow-300 mt-2 font-medium">
+                            Ласкаво просимо!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-gray-600 mb-6 leading-relaxed">
+                Цей ресурс створено для зручного доступу членів нашого **житлово-будівельного кооперативу** до актуальної інформації, нормативних документів, протоколів зборів та контактних даних правління. Наша спільна мета — забезпечити комфортне проживання та ефективне управління нашим будинком.
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Картка 1: Оголошення -->
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <h3 class="font-semibold text-xl text-blue-800 mb-2">Останні Оголошення</h3>
+                    <p class="text-gray-600 text-sm mb-4">Ознайомтесь з важливими оголошеннями, графіками робіт та рішеннями зборів.</p>
+                    <button class="text-blue-600 hover:text-blue-800 font-medium" onclick="showTab('news')">Перейти до оголошень &rarr;</button>
+                </div>
+                <!-- Картка 2: Документи -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <h3 class="font-semibold text-xl text-yellow-800 mb-2">Нормативні Документи</h3>
+                    <p class="text-gray-600 text-sm mb-4">Статут, протоколи, кошториси та фінансові звіти завжди під рукою.</p>
+                    <button class="text-yellow-600 hover:text-yellow-800 font-medium" onclick="showTab('docs')">Завантажити документи &rarr;</button>
+                </div>
+                <!-- Картка 3: Контакти -->
+                <div class="bg-green-50 border-l-4 border-green-500 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <h3 class="font-semibold text-xl text-green-800 mb-2">Зв'язок із Правлінням</h3>
+                    <p class="text-gray-600 text-sm mb-4">Контактні дані та графік прийому Голови та бухгалтера ЖБК.</p>
+                    <button class="text-green-600 hover:text-green-800 font-medium" onclick="showTab('management')">Переглянути контакти &rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секція 2: Оголошення -->
+        <section id="news" class="tab-content bg-white p-6 md:p-10 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Актуальні Оголошення та Новини</h2>
+            
+            <div class="space-y-6">
+                <!-- Оголошення 1 -->
+                <article class="border border-gray-200 p-4 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-gray-900">Проведення позачергових Загальних Зборів</h3>
+                        <span class="text-xs font-medium bg-red-100 text-red-800 px-3 py-1 rounded-full">Терміново</span>
+                    </div>
+                    <p class="text-gray-700 mb-3">
+                        Шановні члени ЖБК! Позачергові Загальні Збори відбудуться **25 жовтня 2025 року о 19:00** в актовій залі. Порядок денний: затвердження кошторису на капітальний ремонт даху. Явка суворо обов'язкова.
+                    </p>
+                    <p class="text-sm text-gray-500">Опубліковано: 05.10.2025</p>
+                </article>
+
+                <!-- Оголошення 2 -->
+                <article class="border border-gray-200 p-4 rounded-lg hover:shadow-md transition duration-300">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-gray-900">Графік відключення гарячої води</h3>
+                        <span class="text-xs font-medium bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full">Планові роботи</span>
+                    </div>
+                    <p class="text-gray-700 mb-3">
+                        У зв'язку з щорічними профілактичними роботами, гарячу воду буде відключено з 01 по 14 листопада. Просимо підготуватися.
+                    </p>
+                    <p class="text-sm text-gray-500">Опубліковано: 30.09.2025</p>
+                </article>
+                
+            </div>
+        </section>
+        
+        <!-- Секція 3: Документи -->
+        <section id="docs" class="tab-content bg-white p-6 md:p-10 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Основні Документи Кооперативу</h2>
+            
+            <div class="space-y-4">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b pb-3">
+                    <span class="text-lg font-medium text-gray-700">Статут ЖБК «СУВОРІВСЬКИЙ-8» (Редакція 2024)</span>
+                    <a href="#" class="text-blue-600 hover:text-blue-800 flex items-center mt-2 sm:mt-0">
+                        <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                        Завантажити PDF
+                    </a>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b pb-3">
+                    <span class="text-lg font-medium text-gray-700">Протокол Загальних Зборів №12 (10.09.2025)</span>
+                    <a href="#" class="text-blue-600 hover:text-blue-800 flex items-center mt-2 sm:mt-0">
+                        <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                        Завантажити PDF
+                    </a>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b pb-3">
+                    <span class="text-lg font-medium text-gray-700">Річний фінансовий звіт за 2024 рік</span>
+                    <a href="#" class="text-blue-600 hover:text-blue-800 flex items-center mt-2 sm:mt-0">
+                        <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                        Завантажити ZIP
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-sm text-gray-500 mt-6 italic">
+                Для доступу до особистих фінансових документів (квитанцій, історії платежів) використовуйте "Особистий Кабінет".
+            </p>
+        </section>
+
+        <!-- Секція 4: Фотогалерея (НОВИЙ РАЗДЕЛ) -->
+        <section id="gallery" class="tab-content bg-white p-6 md:p-10 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Фотогалерея: ЖБК «СУВОРІВСЬКИЙ-8»</h2>
+            <p class="text-gray-600 mb-6">
+                Здесь вы можете разместить фотографии хода работ, отремонтированных секций, субботников или важных событий дома.
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                
+                <!-- Шаблон фото 1 -->
+                <div class="gallery-card bg-gray-100 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1574744005047-e6f76c02a7b8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8" 
+                         alt="Ремонт парадного" 
+                         class="w-full h-40 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="p-3">
+                        <p class="text-sm font-semibold text-gray-700">Ремонт подъезда (Секция 3)</p>
+                        <p class="text-xs text-gray-500 mt-1">Дата: 15.09.2025</p>
+                    </div>
+                </div>
+
+                <!-- Шаблон фото 2 -->
+                <div class="gallery-card bg-gray-100 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1627885741630-f8f533a59573?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDN8fHxlbnwwfHx8fHw%3D" 
+                         alt="Оновлення прибудинкової території" 
+                         class="w-full h-40 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="p-3">
+                        <p class="text-sm font-semibold text-gray-700">Новая детская площадка</p>
+                        <p class="text-xs text-gray-500 mt-1">Дата: 01.08.2025</p>
+                    </div>
+                </div>
+                
+                <!-- Шаблон фото 3. КОПИРУЙТЕ ЭТОТ БЛОК ДЛЯ ДОБАВЛЕНИЯ НОВОГО ФОТО -->
+                <div class="gallery-card bg-gray-100 rounded-lg overflow-hidden shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1549419137-b44c6607e436?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDZ8fHxlbnwwfHx8fHw%3D" 
+                         alt="Суботник" 
+                         class="w-full h-40 object-cover transition duration-300 group-hover:scale-105">
+                    <div class="p-3">
+                        <p class="text-sm font-semibold text-gray-700">Общественный субботник</p>
+                        <p class="text-xs text-gray-500 mt-1">Дата: 20.07.2025</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Секція 5: Правління та Контакти -->
+        <section id="management" class="tab-content bg-white p-6 md:p-10 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Правління ЖБК «СУВОРІВСЬКИЙ-8» та Контактна Інформація</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Контакти Правління -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-4">Органи Управління</h3>
+                    <div class="space-y-4">
+                        <div class="border-b pb-3">
+                            <p class="font-bold text-lg">Голова Правління: Іванов І.І.</p>
+                            <p class="text-gray-600">Телефон: +38 (050) 123-45-67</p>
+                            <p class="text-gray-600">Email: chairman@nashdom.coop</p>
+                        </div>
+                        <div class="border-b pb-3">
+                            <p class="font-bold text-lg">Бухгалтер: Петрова О.С.</p>
+                            <p class="text-gray-600">Телефон: +38 (067) 987-65-43</p>
+                            <p class="text-gray-600">Email: buh@nashdom.coop</p>
+                        </div>
+                        <div class="border-b pb-3">
+                            <p class="font-bold text-lg">Член Правління: Сидоров В.П.</p>
+                            <p class="text-gray-600">Телефон: +38 (093) 111-22-33</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Важливі Контакти та Графік -->
+                <div>
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-4">Важлива Інформація</h3>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-bold text-xl mb-2 text-red-600">Аварійна Служба (24/7)</h4>
+                        <p class="text-2xl font-extrabold text-red-800">+38 (044) 000-11-22</p>
+                        <p class="text-sm text-gray-500">У разі прориву труб, пожежі, відключення електрики (загальнобудинкового).</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-xl mb-2">Графік прийому Правління</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>**Голова:** Вівторок, 18:00 – 20:00 (Офіс ЖБК)</li>
+                            <li>**Бухгалтер:** Четвер, 17:00 – 19:00 (З питань оплати)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Підвал -->
+    <footer class="bg-gray-800 text-white mt-10 p-6">
+        <div class="max-w-7xl mx-auto text-center text-sm">
+            <p>&copy; 2025 ЖБК «СУВОРІВСЬКИЙ-8». Усі права захищені. | <a href="#" class="hover:underline">Політика конфіденційності</a></p>
+            <p class="mt-2 text-gray-400">Сайт призначений виключно для членів ЖБК.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript для керування вкладками -->
+    <script>
+        const tabs = document.querySelectorAll('.tab-button');
+        const contents = document.querySelectorAll('.tab-content');
+        
+        // Функція для перемикання вкладок
+        function showTab(tabId) {
+            // Скидання всіх вкладок
+            contents.forEach(content => {
+                content.classList.remove('active-tab');
+            });
+            tabs.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Активація обраної вкладки
+            const activeContent = document.getElementById(tabId);
+            const activeButtons = document.querySelectorAll(`.tab-button[data-tab="${tabId}"]`);
+            
+            if (activeContent) {
+                activeContent.classList.add('active-tab');
+            }
+            activeButtons.forEach(button => {
+                button.classList.add('active');
+            });
+
+            // Збереження активної вкладки в URL (для можливості поділитися посиланням)
+            history.pushState(null, '', `#${tabId}`);
+        }
+
+        // Обробник натискання на кнопки
+        tabs.forEach(button => {
+            button.addEventListener('click', () => {
+                const tabId = button.getAttribute('data-tab');
+                showTab(tabId);
+            });
+        });
+
+        // Перевірка URL під час завантаження сторінки для активації потрібної вкладки
+        window.onload = function() {
+            const initialTab = window.location.hash ? window.location.hash.substring(1) : 'home';
+            showTab(initialTab);
+        }
+
+    </script>
+</body>
+</html>
